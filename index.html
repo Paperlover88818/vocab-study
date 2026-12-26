@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=continuous-rounds-1" />
   <link rel="stylesheet" href="sync.css?v=auth-2" />
 </head>
 <body>
@@ -52,7 +52,7 @@
 
       <div id="view-library" class="view"><section class="page-title-row"><div><div class="eyebrow"><span class="eyebrow-line"></span>COLLECTION</div><h1>我的词库</h1><p class="welcome-sub">每一个词，都是你走过的路。</p></div><div class="library-title-actions"><button class="secondary-button" id="manage-categories">整理分类</button><button class="primary-button" id="library-import"><span>＋</span> 导入单词</button></div></section><div class="library-toolbar"><div class="filter-tabs"><button class="filter-tab active" data-filter="all">全部 <span id="filter-all-count">0</span></button><button class="filter-tab" data-filter="due">待复习 <span id="filter-due-count">0</span></button><button class="filter-tab" data-filter="mastered">已掌握 <span id="filter-mastered-count">0</span></button></div><label class="search-box"><span>⌕</span><input id="search-input" type="search" placeholder="搜索单词或释义" /></label></div><div class="category-filters" id="category-filters"></div><div id="library-content"></div></div>
 
-      <div id="view-review" class="view"><section class="review-page"><div class="review-top"><button class="back-button" id="leave-review">← <span>返回首页</span></button><div class="review-progress-label"><span id="review-progress">0 / 0</span><div class="progress-track"><i id="progress-fill"></i></div></div><button class="icon-button" id="shuffle-button" title="重新开始">↻</button></div><div id="review-stage"></div></section></div>
+      <div id="view-review" class="view"><section class="review-page"><div class="review-top"><button class="back-button" id="leave-review">← <span>返回首页</span></button><div class="review-progress-label"><span id="review-progress">0 / 0</span><div class="progress-track"><i id="progress-fill"></i></div></div><button class="icon-button" id="shuffle-button" title="打乱并重新开始本轮">↻</button></div><div id="review-stage"></div></section></div>
     </main>
   </div>
 
@@ -64,7 +64,7 @@
   <div class="modal-backdrop" id="theme-modal" aria-hidden="true"><section class="modal theme-modal" role="dialog" aria-modal="true" aria-labelledby="theme-title"><button class="modal-close" data-close-theme aria-label="关闭" onclick="document.getElementById('theme-modal').classList.remove('open')">×</button><div class="modal-eyebrow"><span>◐</span> MAKE IT YOURS</div><h2 id="theme-title">选择你的皮肤</h2><p class="modal-intro">主题偏好会随账号同步到你的其他设备。</p><div class="theme-options"><button class="theme-option" data-theme-choice="blue-gray" onclick="window.shiciApp.setTheme('blue-gray')"><span class="theme-preview preview-bluegray"><i></i><i></i><b></b></span><span class="theme-option-copy"><strong>蓝灰色</strong><small>清爽、安静，专注每一个词</small></span><span class="theme-check">✓</span></button><button class="theme-option" data-theme-choice="pride" onclick="window.shiciApp.setTheme('pride')"><span class="theme-preview preview-pride"><i></i><i></i><b></b></span><span class="theme-option-copy"><strong>骄傲彩虹</strong><small>为多元、包容与真实的自己添彩</small></span><span class="theme-check">✓</span></button></div><div class="theme-sync-note" id="theme-sync-note">当前设备本机保存；登录后主题将参与云同步。</div></section></div>
   <div class="toast" id="toast" role="status"></div>
   <script src="sync-config.js"></script>
-  <script src="app.js?v=delete-sync-1"></script>
+  <script src="app.js?v=continuous-rounds-1"></script>
   <script src="sync.js?v=delete-sync-1"></script>
 </body>
 </html>
